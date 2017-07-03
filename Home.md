@@ -1,1 +1,5 @@
-Welcome to the sdr-calibrator wiki!
+Welcome to the sdr-calibrator wiki.
+
+Topics to be created:
+
+* Roadmap!
