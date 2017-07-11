@@ -19,7 +19,7 @@
 <td align="left">Support <i>additional radio types</i>. At least: Nuand bladeRF, RTL-SDR.</td></tr>
 
 <tr align="center" valign="middle"><td> </td><td> </td><td>X</td>  <td>X</td><td>X</td>
-<td align="left">More precise specification of the <i>file header metadata</i></td></tr>
+<td align="left">More precise specification of the <i>file header metadata.</i></td></tr>
 
 <tr align="center" valign="middle"><td>X</td><td>X</th><td> </td>  <td>X</td><td>X</td>
 <td align="left">Accommodate radios for which the required gain correction is not a function of frequency alone. </td></tr>
